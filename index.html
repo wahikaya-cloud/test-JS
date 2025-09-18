@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kvíz z JavaScriptu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kvíz o programování v JavaScriptu</h1>
+        <div id="quiz-container">
+            <div id="question-card" class="question-card hidden">
+                <p id="question-text"></p>
+                <div id="answers-container" class="answers-container"></div>
+            </div>
+            <button id="next-btn" class="hidden">Další otázka</button>
+            <div id="result-container" class="result-container hidden">
+                <h2 id="result-text"></h2>
+                <button id="restart-btn">Restartovat kvíz</button>
+            </div>
+            <div id="start-screen" class="start-screen">
+                <h2>Vítejte v kvízu!</h2>
+                <p>Otestujte si své znalosti z JavaScriptu.</p>
+                <button id="start-btn">Spustit kvíz</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
